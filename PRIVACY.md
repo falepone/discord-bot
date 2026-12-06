@@ -2,7 +2,7 @@
 
 **Son Güncelleme:** 06.12.2026
 
-Bu Gizlilik Politikası, **[Bot Adı]** ("Bot") kullanıldığında hangi verilerin toplandığını, nasıl kullanıldığını ve nasıl korunduğunu açıklar.
+Bu Gizlilik Politikası, **[duck]** ("Bot") kullanıldığında hangi verilerin toplandığını, nasıl kullanıldığını ve nasıl korunduğunu açıklar.
 
 ## 1. Toplanan Veriler
 Bot, temel işlevlerini yerine getirebilmek için yalnızca gerekli olan aşağıdaki Discord verilerini işler ve saklar:
@@ -19,4 +19,4 @@ Bot, temel işlevlerini yerine getirebilmek için yalnızca gerekli olan aşağ�
 * Kullanıcılar kendilerine ait verilerin silinmesini talep etme hakkına sahiptir. Veri silme talebi için geliştirici ile iletişime geçildiğinde ilgili veriler en geç 7 gün içinde kalıcı olarak silinir.
 
 ## 4. İletişim
-Gizlilik politikası veya verilerinizin silinmesi ile ilgili talepleriniz için Discord üzerinden **[Discord Kullanıcı Adınız]** veya **[E-posta Adresiniz]** adresinden ulaşabilirsiniz.
+Gizlilik politikası veya verilerinizin silinmesi ile ilgili talepleriniz için Discord üzerinden **[faleponetv]** veya **[7buluterl2@gmail.com]** adresinden ulaşabilirsiniz.
