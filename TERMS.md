@@ -2,7 +2,7 @@
 
 **Son Güncelleme:** 06.12.2026
 
-Lütfen **[Bot Adı]** Discord botunu ("Bot") kullanmadan önce bu Hizmet Koşullarını dikkatlice okuyun. Botu sunucunuza ekleyerek veya komutlarını kullanarak bu koşulları kabul etmiş sayılırsınız.
+Lütfen **[duck]** Discord botunu ("Bot") kullanmadan önce bu Hizmet Koşullarını dikkatlice okuyun. Botu sunucunuza ekleyerek veya komutlarını kullanarak bu koşulları kabul etmiş sayılırsınız.
 
 ## 1. Kullanım Kuralları
 * Botu yalnızca Discord'un kendi Hizmet Koşulları ve Topluluk İlkeleri çerçevesinde kullanabilirsiniz.
@@ -16,4 +16,4 @@ Bot geliştiricisi, botun kullanımından veya kullanılamamasından kaynaklanab
 Geliştirici, bu koşulları önceden bildirimde bulunmaksızın güncelleme hakkını saklı tutar. Güncellemeler bu sayfa üzerinden yayınlanır.
 
 ## 4. İletişim
-Hizmet koşulları ile ilgili sorularınız için Discord üzerinden **[Discord Kullanıcı Adınız]** veya **[E-posta Adresiniz]** aracılığıyla iletişime geçebilirsiniz.
+Hizmet koşulları ile ilgili sorularınız için Discord üzerinden **[faleponetv]** veya **[7buluterl2@gmail.com]** aracılığıyla iletişime geçebilirsiniz.
